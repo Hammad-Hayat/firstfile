@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Book a DPF cleaning, diagnostic, or regeneration appointment online. Fast confirmation, same-day service available.">
+<title>Book a Service — DPF Cleaning</title>
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo"><span class="logo-mark">DPF</span><span>DPF Cleaning</span></a>
+    <button class="nav-toggle" aria-label="Menu">☰</button>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="contact.html">Contact</a>
+      <a href="booking.html" class="btn btn-primary">Book Service</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-head">
+    <div class="container">
+      <span class="eyebrow">Book Online</span>
+      <h1>Book Your DPF Service</h1>
+      <p>Fill in the form below and we'll confirm your appointment within the hour. Same-day slots often available.</p>
+      <div class="crumbs"><a href="index.html">Home</a> &rsaquo; Book</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <form class="form-wrap" data-form novalidate>
+        <div class="alert alert-success"></div>
+        <div class="alert alert-error"></div>
+
+        <div class="form-row">
+          <div class="field"><label for="b-name">Full Name *</label><input id="b-name" name="name" type="text" required></div>
+          <div class="field"><label for="b-email">Email *</label><input id="b-email" name="email" type="email" required></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label for="b-phone">Phone *</label><input id="b-phone" name="phone" type="tel" required></div>
+          <div class="field">
+            <label for="b-service">Service *</label>
+            <select id="b-service" name="service" required>
+              <option value="">Choose a service…</option>
+              <option value="cleaning">DPF Deep Cleaning</option>
+              <option value="diagnostics">Diagnostics</option>
+              <option value="regeneration">Forced Regeneration</option>
+              <option value="flow-test">Flow Testing</option>
+              <option value="sensors">Sensor / EGR Service</option>
+              <option value="fleet">Fleet Enquiry</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field"><label for="b-make">Vehicle Make</label><input id="b-make" name="make" type="text" placeholder="e.g. Ford"></div>
+          <div class="field"><label for="b-model">Model &amp; Year</label><input id="b-model" name="model" type="text" placeholder="e.g. F-250 2019"></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label for="b-vin">VIN (optional)</label><input id="b-vin" name="vin" type="text"></div>
+          <div class="field"><label for="b-date">Preferred Date *</label><input id="b-date" name="preferred_date" type="date" required></div>
+        </div>
+
+        <div class="field"><label for="b-notes">Notes / Symptoms</label><textarea id="b-notes" name="notes" placeholder="Describe any warning lights, power loss, or recent work..."></textarea></div>
+
+        <button type="submit" class="btn btn-primary">Request Booking</button>
+        <p class="form-note">You'll receive a confirmation email and SMS. No payment required to book.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="logo"><span class="logo-mark">DPF</span><span>DPF Cleaning</span></div>
+        <p>Professional Diesel Particulate Filter cleaning, diagnostics, and regeneration services for trucks, vans, and fleets.</p>
+      </div>
+      <div><h4>Services</h4><ul><li><a href="services.html">DPF Cleaning</a></li><li><a href="services.html">Diagnostics</a></li><li><a href="services.html">Regeneration</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="tel:+15555551234">(555) 555-1234</a></li><li><a href="mailto:hello@dpfcleaning.com">hello@dpfcleaning.com</a></li><li>Mon–Sat · 7am–7pm</li></ul></div>
+    </div>
+    <div class="foot-bottom">© 2026 DPF Cleaning. All rights reserved.</div>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+<script src="assets/js/supabase-config.js"></script>
+<script src="assets/js/booking-form.js"></script>
+<script>
+// Preselect service from ?service= query param
+(function(){
+  var m = location.search.match(/service=([^&]+)/);
+  if(m){ var sel = document.getElementById('b-service'); if(sel){ sel.value = decodeURIComponent(m[1]); }}
+})();
+</script>
+</body>
+</html>

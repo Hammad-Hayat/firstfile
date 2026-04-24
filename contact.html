@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Contact DPF Cleaning — call, email, or send us a message. We respond within the hour during business hours.">
+<title>Contact — DPF Cleaning</title>
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo"><span class="logo-mark">DPF</span><span>DPF Cleaning</span></a>
+    <button class="nav-toggle" aria-label="Menu">☰</button>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="contact.html">Contact</a>
+      <a href="booking.html" class="btn btn-primary">Book Service</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-head">
+    <div class="container">
+      <span class="eyebrow">Contact Us</span>
+      <h1>Get In Touch</h1>
+      <p>Questions, quotes, or fleet enquiries — we'd love to hear from you. Responses within the hour during business hours.</p>
+      <div class="crumbs"><a href="index.html">Home</a> &rsaquo; Contact</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="info-grid">
+        <div class="info"><div class="icon" style="margin:0 auto 14px">📞</div><h4>Call</h4><p><a href="tel:+15555551234">(555) 555-1234</a></p></div>
+        <div class="info"><div class="icon accent" style="margin:0 auto 14px">✉️</div><h4>Email</h4><p><a href="mailto:hello@dpfcleaning.com">hello@dpfcleaning.com</a></p></div>
+        <div class="info"><div class="icon" style="margin:0 auto 14px">📍</div><h4>Visit</h4><p>124 Industrial Way<br>Springfield, IL 62701</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-soft">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Message Us</span>
+        <h2>Send Us a Quick Message</h2>
+      </div>
+      <form class="form-wrap" data-form data-supabase="contact_messages" novalidate>
+        <div class="alert alert-success"></div>
+        <div class="alert alert-error"></div>
+        <div class="form-row">
+          <div class="field"><label for="c-name">Name *</label><input id="c-name" name="name" type="text" required></div>
+          <div class="field"><label for="c-email">Email *</label><input id="c-email" name="email" type="email" required></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label for="c-phone">Phone</label><input id="c-phone" name="phone" type="tel"></div>
+          <div class="field"><label for="c-subject">Subject</label><input id="c-subject" name="subject" type="text" placeholder="e.g. quote request"></div>
+        </div>
+        <div class="field"><label for="c-msg">Message *</label><textarea id="c-msg" name="message" required placeholder="Tell us about your vehicle and what's happening..."></textarea></div>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <p class="form-note">By submitting you agree to our terms. We never share your details.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="logo"><span class="logo-mark">DPF</span><span>DPF Cleaning</span></div>
+        <p>Professional Diesel Particulate Filter cleaning, diagnostics, and regeneration services for trucks, vans, and fleets.</p>
+      </div>
+      <div><h4>Services</h4><ul><li><a href="services.html">DPF Cleaning</a></li><li><a href="services.html">Diagnostics</a></li><li><a href="services.html">Regeneration</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="tel:+15555551234">(555) 555-1234</a></li><li><a href="mailto:hello@dpfcleaning.com">hello@dpfcleaning.com</a></li><li>Mon–Sat · 7am–7pm</li></ul></div>
+    </div>
+    <div class="foot-bottom">© 2026 DPF Cleaning. All rights reserved.</div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="assets/js/supabase-config.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/contact-form.js"></script>
+</body>
+</html>
